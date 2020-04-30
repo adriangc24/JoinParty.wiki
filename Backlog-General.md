@@ -1,0 +1,20 @@
+## Idea principal 💡
+Aquesta idea sorgeix de la necessitat de poder veure concerts, espectacles, music live sessions etc. de forma no presencial i amb amics
+Per exemple poder filtrar per tipus d'esdeveniment, visualitzadors, qui emet...
+
+## Descripció del projecte 📄
+Aplicació de tipus "video conferencia" on pots veure esdeveniments amb els teus amics per exemple: veure una live session del teu DJ favorit en live o veure algun gameplay, monóleg amb els familiars.
+
+## Especificacions 📋✔️
+<li>Videoconferencia en directe</li>
+<li>Desplegar aplicació nativa multiplataforma (IOS & ANDROID) amb React Native</li>
+<li>Implementació control de sessions Firebase</li>
+<li>Encriptació dades amb Firebase</li>
+<li>Automatitzar integració dels vídeos a la plataforma ex: get videos API youtube, twitch</li>
+<li>Arribar acord amb discoteques per possar live sessions</li>
+
+## Diagrama Despliegue📈 
+![](https://i.ibb.co/Ykcy72x/Diagrama.png)
+
+## Wireframes 📱✏️
+https://www.figma.com/file/kEBs16Id5T4Z3Tk8wYhrjG/JoinParty?node-id=0%3A1
