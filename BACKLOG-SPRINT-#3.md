@@ -2,7 +2,7 @@
 Hem tornat a tenir alguns contratemps com per exemple la incompatibilitat del protocol de webRTC i EXPO.<br>
 Qué es EXPO ?<br>
 - És un paquet que permet compilar i executar les aplicacions a IOS sense la necessitat de tenir un MAC (peça fonamental per fer aplicacions natiues) <br>
-[LIMITACIONS EXPO](https://docs.expo.io/introduction/why-not-expo/)
+[LIMITACIONS EXPO](https://docs.expo.io/introduction/why-not-expo/)<br>
 Per això que hem de migrar un altre cop el projecte cap a react-native i no podrem comprovar els canvis en plataforma IOS.
 
 [Descripció app](https://github.com/adriangc24/JoinParty/wiki/BACKLOG-GENERAL#descripci%C3%B3-del-projecte-)
