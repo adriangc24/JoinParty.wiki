@@ -8,11 +8,11 @@ Després d'una llarga reflexió hem decidit canviar la direcció del projecte pe
 
 # Backlog + specs:
  ## App | Joan Gómez | 20h - Adrián González | 20h
-- Disseny UI App. (5h)
-- Implementar métodes API REST. (4h)
-- Pantalla login: Fer una pantalla on pots posar el teu usuari i la teva contraseña per poder inicia sessió. (4h)
+- Disseny UI App. (5h)  ✅
+- Implementar métodes API REST. (4h)  ✅
+- Pantalla login: Fer una pantalla on pots posar el teu usuari i la teva contraseña per poder inicia sessió. (4h) ✅
 - Integrar inici de sessió amb google. (2h)
-- Establir trucada p2p amb WebRTC. (12h)
-- Implementar pantalla principal APP. (6h)
+- Establir trucada p2p amb WebRTC. (12h) ~
+- Implementar pantalla principal APP. (6h) 
 - Disseny col·leccions basse de dades. (3h)
 - Pantall perfil usuari. (4h)
