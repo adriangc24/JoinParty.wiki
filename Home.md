@@ -16,5 +16,8 @@ Aplicació de tipus "video conferencia" on pots veure esdeveniments amb els teus
 ## Diagrama Despliegue📈 
 ![](https://i.ibb.co/Ykcy72x/Diagrama.png)
 
+## Diagrama arquitectura WebRTC
+![](https://www.w3.org/TR/webrtc/images/peerstates.svg)
+
 ## Wireframes 📱✏️
 https://www.figma.com/file/kEBs16Id5T4Z3Tk8wYhrjG/JoinParty?node-id=0%3A1
