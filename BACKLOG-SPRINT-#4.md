@@ -1,5 +1,5 @@
 # Dades del Sprint:
- - Aquest sprint comença el dia 05/05/2020 i acaba el 12/05/2020.
+ - Aquest sprint comença el dia 12/05/2020 i acaba el 17/05/2020.
  - Disposem d'un total de 40h, dividides en 20h per cap.
 
 # Backlog + specs:
