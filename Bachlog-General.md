@@ -5,7 +5,8 @@ Per exemple poder filtrar per tipus d'esdeveniment, visualitzadors, qui emet...
 ## Descripció del projecte 📄
 Aplicació de tipus "video conferencia" on pots veure esdeveniments amb els teus amics per exemple: veure una live session del teu DJ favorit en live o veure algun gameplay, monóleg amb els familiars.
 - Consta d' una pantalla de login on pots iniciar sessió, iniciar amb google o registrar-te.
-- Pantalla de newfeed (tipus instagram) on pots veure les últimes publicacions de persones que segueixes, pots deixar comentar i donar like.
+- Pantalla de newsfeed (tipus instagram) on pots veure les últimes publicacions de persones que segueixes, pots deixar comentar i donar like.
+- Pantalla per iniciar vídeo en directe.
 - Pantalla per buscar events o persones i veure si están en directe.
 - Per útlim la pantalla de perfil on pots editar la teva informació, pujar foto de perfil i tancar la sessió.
 
