@@ -1,3 +1,7 @@
+# Dades del Sprint:
+ - Aquest sprint comença el dia 05/05/2020 i acaba el 12/05/2020.
+ - Disposem d'un total de 40h, dividides en 20h per cap.
+
 # Backlog + specs:
  ## App | Joan Gómez | 20h - Adrián González | 20h
 - Integrar inici de sessió amb google. (2h)
