@@ -21,3 +21,6 @@ Aplicació de tipus "video conferencia" on pots veure esdeveniments amb els teus
 
 ## Wireframes 📱✏️
 https://www.figma.com/file/kEBs16Id5T4Z3Tk8wYhrjG/JoinParty?node-id=0%3A1
+![](https://i.ibb.co/YDZZHCD/Anotaci-n-2020-05-12-175032.png)
+![](https://i.ibb.co/Xp297xS/Anotaci-n-2020-05-12-175101.png)
+![](https://i.ibb.co/1nHJT0Y/Anotaci-n-2020-05-12-175118.png)
