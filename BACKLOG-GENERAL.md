@@ -29,7 +29,7 @@ Aplicació de tipus "video conferencia" on pots veure esdeveniments amb els teus
 * [NATIVE BASE](https://nativebase.io/) - Llibreria de components react native
 * [FIREBASE](https://firebase.google.com/?hl=es) - Gestor de BBD no relacional  hosting
 * [NODE JS](https://nodejs.org/es/) - Entorno de ejecución JavaScript orientado a eventos asíncronos del lado servidor
-* [WEBRTC] (https://webrtc.org/) - Protocolo de videocomunicación en tiempo real
+* [WEBRTC](https://webrtc.org/) - Protocolo de videocomunicación en tiempo real
 
 ## Wireframes 📱✏️
 https://www.figma.com/file/kEBs16Id5T4Z3Tk8wYhrjG/JoinParty?node-id=0%3A1
