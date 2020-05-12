@@ -1,0 +1,10 @@
+# Backlog + specs:
+ ## App | Joan Gómez | 20h - Adrián González | 20h
+- Integrar inici de sessió amb google. (2h)
+- Disseny d'arquitactura de les trucades. (5h)
+- Establir trucada grupal (investigació + implementació). (15h)
+- Fotos de perfil (pujar i rebre). (4h)
+- Crear lògica del News Feed. (2h)
+- Sistema d'amics. (6h)
+- Trucada a un amic. (4h)
+- Sistema de Xat a les trucades. (2h)
