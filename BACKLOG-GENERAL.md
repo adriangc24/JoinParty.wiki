@@ -24,6 +24,13 @@ Aplicació de tipus "video conferencia" on pots veure esdeveniments amb els teus
 ## Diagrama arquitectura WebRTC
 ![](https://www.w3.org/TR/webrtc/images/peerstates.svg)
 
+## Tecnologíes utilitzadas 🛠️
+* [REACT NATIVE](https://reactnative.dev/) - Framework para aplicaciones nativas basado en JS
+* [NATIVE BASE](https://nativebase.io/) - Llibreria de components react native
+* [FIREBASE](https://firebase.google.com/?hl=es) - Gestor de BBD no relacional  hosting
+* [NODE JS](https://nodejs.org/es/) - Entorno de ejecución JavaScript orientado a eventos asíncronos del lado servidor
+* [WEBRTC] (https://webrtc.org/) - Protocolo de videocomunicación en tiempo real
+
 ## Wireframes 📱✏️
 https://www.figma.com/file/kEBs16Id5T4Z3Tk8wYhrjG/JoinParty?node-id=0%3A1
 ![](https://i.ibb.co/YDZZHCD/Anotaci-n-2020-05-12-175032.png)
