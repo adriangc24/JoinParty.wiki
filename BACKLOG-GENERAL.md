@@ -25,11 +25,11 @@ Aplicació de tipus "video conferencia" on pots veure esdeveniments amb els teus
 ![](https://blog.mgechev.com/images/yeoman-angular-webrtc/sequence-webrtc.png)
 
 ## Tecnologíes utilitzadas 🛠️
-* [REACT NATIVE](https://reactnative.dev/) - Framework para aplicaciones nativas basado en JS
+* [REACT NATIVE](https://reactnative.dev/) - Framework per aplicacions natives basat en JS
 * [NATIVE BASE](https://nativebase.io/) - Llibreria de components react native
 * [FIREBASE](https://firebase.google.com/?hl=es) - Gestor de BBD no relacional  hosting
-* [NODE JS](https://nodejs.org/es/) - Entorno de ejecución JavaScript orientado a eventos asíncronos del lado servidor
-* [WEBRTC](https://webrtc.org/) - Protocolo de videocomunicación en tiempo real
+* [NODE JS](https://nodejs.org/es/) - Entorn d'execució JavaScript orientat a esdeveniments asíncrons del servidor
+* [WEBRTC](https://webrtc.org/) - Projecte Open source que permet establir connexions P2P amb possibilitat de fer streaming d'àudio i/o vídeo (videotrucada).
 
 ## Wireframes 📱✏️
 https://www.figma.com/file/kEBs16Id5T4Z3Tk8wYhrjG/JoinParty?node-id=0%3A1
