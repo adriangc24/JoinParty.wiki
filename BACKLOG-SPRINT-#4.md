@@ -11,4 +11,4 @@
 - Crear lògica del News Feed. (2h)
 - Sistema d'amics. (6h)
 - Trucada a un amic. (4h)
-- Sistema de Xat a les trucades. (2h)
+- Sistema de cerca de persones. (2h)
