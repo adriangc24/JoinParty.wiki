@@ -25,7 +25,7 @@ Aplicació de tipus "video conferencia" on pots veure esdeveniments amb els teus
 ![](https://i.ibb.co/Ykcy72x/Diagrama.png)
 
 ## Diagrama arquitectura WebRTC
-![](https://blog.mgechev.com/images/yeoman-angular-webrtc/sequence-webrtc.png)
+![](https://vietcanho.files.wordpress.com/2017/07/webrtc-peers.png?w=377&h=390)
 
 ## Tecnologíes utilitzadas 🛠️
 * [REACT NATIVE](https://reactnative.dev/) - Framework per aplicacions natives basat en JS
