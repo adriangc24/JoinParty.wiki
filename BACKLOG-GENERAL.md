@@ -20,7 +20,7 @@ Aplicació de tipus "video conferencia" on pots veure esdeveniments amb els teus
 ### ¿Per qué aquestes tecnologíes ? ❓🛠️
 Hem decidit escollir aquestes tecnologíes ja que són pioneres al mercat actual.
 - Firebase permet la gestió sencera del backend, incorpora node js però amb moltes funcionalitats afegides i ja preparades per ser integrades a la teva aplicació, ja sigui android, ios o web.
-- React Native permet compilar aplicacions a codi nadiu escrivint JSX (variant de javascript) sense la necessitat d'escriure codi en java / kotil ó objective c / swift.
+- React Native permet compilar aplicacions a codi nadiu escrivint JSX (variant de javascript) sense la necessitat d'escriure codi en java / kotlin ó objective c / swift.
 - WebRTC permet connactarte amb gent mitjançant streaming d'audio/video, per tant facilita molt la feina que no haver d'agafar-hi un protocol més primitiu tipus http i haver-hi de configurar tot el sistema.
 
 ## Especificacions 📋✔️
