@@ -18,9 +18,6 @@ Aplicació de tipus "video conferencia" on pots veure esdeveniments amb els teus
 <li>Automatitzar integració dels vídeos a la plataforma ex: get videos API youtube, twitch</li>
 <li>Arribar acord amb discoteques per possar live sessions</li>
 
-## Diagrama BBDD
-![](https://i.ibb.co/BGR1Jkc/Join-Party.png)
-
 ## Diagrama Despliegue📈 
 - Hem utilitzat Firebase com a backend manager ja que porta integrat NODE JS versió 8, per això que facilita molt la integració amb l'applicació i el deployment.
 - Utilitzem Node peró només quan volem pujar algun trigger a la BBD (Firebase functions)<br/>
@@ -30,6 +27,9 @@ Aplicació de tipus "video conferencia" on pots veure esdeveniments amb els teus
 WebRTC, también conocido como Web Real-Time Communications, es un proyecto de código abierto – promovido por Google, Mozilla y otros – que permite comunicaciones en tiempo real sin plug-ins a través de una API Javascript. Facilita las aplicaciones de llamadas de voz, chat de video y compartimiento de archivos entre navegadores.
 
 ![](https://vietcanho.files.wordpress.com/2017/07/webrtc-peers.png?w=377&h=390)
+
+## Diagrama BBDD
+![](https://i.ibb.co/BGR1Jkc/Join-Party.png)
 
 ## Tecnologíes utilitzadas 🛠️
 * [REACT NATIVE](https://reactnative.dev/) - Framework per aplicacions natives basat en JS
