@@ -34,7 +34,7 @@ Hem decidit escollir aquestes tecnologíes ja que són pioneres al mercat actual
 ## Diagrama Despliegue📈 
 - Hem utilitzat Firebase com a backend manager ja que porta integrat NODE JS versió 8, per això que facilita molt la integració amb l'applicació i el deployment.
 - Utilitzem Node peró només quan volem pujar algun trigger a la BBD (Firebase functions)<br/>
-![](https://i.ibb.co/PQnvyv7/Deployment.png)
+![](https://ibb.co/dDxnFVM)
 
 ## Diagrama arquitectura WebRTC
 WebRTC, también conocido como Web Real-Time Communications, es un proyecto de código abierto – promovido por Google, Mozilla y otros – que permite comunicaciones en tiempo real sin plug-ins a través de una API Javascript. Facilita las aplicaciones de llamadas de voz, chat de video y compartimiento de archivos entre navegadores.
@@ -42,7 +42,7 @@ WebRTC, también conocido como Web Real-Time Communications, es un proyecto de c
 ![](https://vietcanho.files.wordpress.com/2017/07/webrtc-peers.png?w=377&h=390)
 
 ## Diagrama BBDD
-![](https://i.ibb.co/BGR1Jkc/Join-Party.png)
+![](https://i.ibb.co/SBGqbMy/Join-Party-Firebase-1.png)
 
 ## Wireframes 📱✏️
 https://www.figma.com/file/kEBs16Id5T4Z3Tk8wYhrjG/JoinParty?node-id=0%3A1
