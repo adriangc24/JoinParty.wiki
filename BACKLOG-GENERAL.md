@@ -50,19 +50,19 @@ La principal característica de la Realtime Database de Firebase és que es basa
 <br>
 Login de la aplicación, requiere de email y contraseña, en caso de no disponer puedes registrarte.
 ![](https://i.ibb.co/bLqnS2Z/login.png)
-<br>Pantalla de registro, debes completar el correo, nombre, apellido/s, nombre de usuario y contraseña para poder crear una cuenta.
+<br>Pantalla de registro, debes completar el correo, nombre, apellido/s, nombre de usuario y contraseña para poder crear una cuenta.<br>
 ![](https://i.ibb.co/Df2mb05/register.png)
-<br>Pantalla principal, aquí se muestran las últimas novedades en cuanto a publicaciones de usuarios a los cuales sigues, constan del avatar del propio usario, su displayname, un gif/foto describiendo el directo que realizarán, numero de likes y comentarios, y cuanto hace que fue publicada.
+<br>Pantalla principal, aquí se muestran las últimas novedades en cuanto a publicaciones de usuarios a los cuales sigues, constan del avatar del propio usario, su displayname, un gif/foto describiendo el directo que realizarán, numero de likes y comentarios, y cuanto hace que fue publicada.<br>
 ![](https://i.ibb.co/KLZJfFR/home.png)
 <br>Pantalla del perfil, desde aquí puedes cerrar la sesión, subir una foto para ponertela de perfil, modificar tu descripción, nombre, apellido/apellidos y nombre de usuario.
-<br>Para cambiar cualquier campo excepto descripción deberás introducir la contraseña. 
+<br>Para cambiar cualquier campo excepto descripción deberás introducir la contraseña.<br>
 ![](https://i.ibb.co/NjYP5j2/profile-Screen.png)
 <br>Pantalla de búsqueda, desde aquí podras buscar entre todos los usarios de la aplicación y decidir a quien seguir dándo click en el boton de follow.
-<br>La búsqueda és en tiempo real por lo tanto no deberás darle a ningún botoón para hacer submit, simplemente a medida que vas escribiendo se van filtrando dichos resultados.
-![](https://i.ibb.co/XXDFmcz/search1.png)
+<br>La búsqueda és en tiempo real por lo tanto no deberás darle a ningún botoón para hacer submit, simplemente a medida que vas escribiendo se van filtrando dichos resultados.<br>
+![](https://i.ibb.co/XXDFmcz/search1.png)<br>
 ![](https://i.ibb.co/02H5kQg/search2.png)
 <br>Pantalla de llamada, desde aquí podrás establecer una llamada con alguien a quien sigas.
-<br>Tienes las opciones de colgar, silenciarte,desactivar la cámara y cambiar esta de frontal a interior. 
+<br>Tienes las opciones de colgar, silenciarte,desactivar la cámara y cambiar esta de frontal a interior.<br> 
 ![](https://i.ibb.co/pWmHq94/call.png)
 
 
