@@ -10,6 +10,19 @@ Aplicació de tipus "video conferencia" on pots veure esdeveniments amb els teus
 - Pantalla per buscar events o persones i veure si están en directe.
 - Per útlim la pantalla de perfil on pots editar la teva informació, pujar foto de perfil i tancar la sessió.
 
+## Tecnologíes utilitzadas 🛠️
+* [REACT NATIVE](https://reactnative.dev/) - Framework per aplicacions natives basat en JS
+* [NATIVE BASE](https://nativebase.io/) - Llibreria de components react native
+* [FIREBASE](https://firebase.google.com/?hl=es) - Gestor de BBD no relacional i hosting (BAAS Backend as a service)
+* [NODE JS](https://nodejs.org/es/) - Entorn d'execució JavaScript orientat a esdeveniments asíncrons del servidor
+* [WEBRTC](https://webrtc.org/) - Projecte Open source que permet establir connexions P2P amb possibilitat de fer streaming d'àudio i/o vídeo (videotrucada).
+
+### ¿Per qué aquestes tecnologíes ? ❓🛠️
+Hem decidit escollir aquestes tecnologíes ja que són pioneres al mercat actual.
+- Firebase permet la gestió sencera del backend, incorpora node js però amb moltes funcionalitats afegides i ja preparades per ser integrades a la teva aplicació, ja sigui android, ios o web.
+- React Native permet compilar aplicacions a codi nadiu escrivint JSX (variant de javascript) sense la necessitat d'escriure codi en java / kotil ó objective c / swift.
+- WebRTC permet connactarte amb gent mitjançant streaming d'audio/video, per tant facilita molt la feina que no haver d'agafar-hi un protocol més primitiu tipus http i haver-hi de configurar tot el sistema.
+
 ## Especificacions 📋✔️
 <li>Videoconferencia en directe</li>
 <li>Desplegar aplicació nativa multiplataforma (IOS & ANDROID) amb React Native</li>
@@ -30,13 +43,6 @@ WebRTC, también conocido como Web Real-Time Communications, es un proyecto de c
 
 ## Diagrama BBDD
 ![](https://i.ibb.co/BGR1Jkc/Join-Party.png)
-
-## Tecnologíes utilitzadas 🛠️
-* [REACT NATIVE](https://reactnative.dev/) - Framework per aplicacions natives basat en JS
-* [NATIVE BASE](https://nativebase.io/) - Llibreria de components react native
-* [FIREBASE](https://firebase.google.com/?hl=es) - Gestor de BBD no relacional i hosting (BAAS Backend as a service)
-* [NODE JS](https://nodejs.org/es/) - Entorn d'execució JavaScript orientat a esdeveniments asíncrons del servidor
-* [WEBRTC](https://webrtc.org/) - Projecte Open source que permet establir connexions P2P amb possibilitat de fer streaming d'àudio i/o vídeo (videotrucada).
 
 ## Wireframes 📱✏️
 https://www.figma.com/file/kEBs16Id5T4Z3Tk8wYhrjG/JoinParty?node-id=0%3A1
