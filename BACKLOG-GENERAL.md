@@ -46,7 +46,7 @@ La principal característica de la Realtime Database de Firebase és que es basa
 ![](https://i.ibb.co/1TjH1PQ/Join-Party-Firebase-1.png)
 
 ## Wireframes 📱✏️
-https://www.figma.com/file/kEBs16Id5T4Z3Tk8wYhrjG/JoinParty?node-id=0%3A1
+[Wireframes al Figma](https://www.figma.com/file/kEBs16Id5T4Z3Tk8wYhrjG/JoinParty?node-id=0%3A1)
 ![](https://i.ibb.co/bLqnS2Z/login.png)
 ![](https://i.ibb.co/Df2mb05/register.png)
 ![](https://i.ibb.co/KLZJfFR/home.png)
