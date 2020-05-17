@@ -22,6 +22,8 @@ Aplicació de tipus "video conferencia" on pots veure esdeveniments amb els teus
 ![](https://i.ibb.co/BGR1Jkc/Join-Party.png)
 
 ## Diagrama Despliegue📈 
+- Hem utilitzat Firebase com a backend manager ja que porta integrat NODE JS versió 8, per això que facilita molt la integració amb l'applicació i el deployment.
+- Utilitzem Node peró només quan volem pujar algun trigger a la BBD (Firebase functions)<br/>
 ![](https://i.ibb.co/PQnvyv7/Deployment.png)
 
 ## Diagrama arquitectura WebRTC
