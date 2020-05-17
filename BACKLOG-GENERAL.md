@@ -44,8 +44,6 @@ WebRTC, también conocido como Web Real-Time Communications, es un proyecto de c
 ## Diagrama BBDD
 La principal característica de la Realtime Database de Firebase és que es basa en un arbre JSON gegant, el que vol dir que no tenim una típica estructura de taules amb entitat i relació. Per això, hem optat per fer servir l'estructura de dades més plana que hem pogut. D'aquesta manera, quan volem arribar a alguna dada com per exemple, els grups als quals pertany un usuari o alguna trucada que té, no hem d'entrar a l'objecte sencer d'usuari, passant per totes les sub-col·leccions que conté. Si no que només amb l'Id de l'usuai podem arribar ràpidament a l'objecte que ens interessa sense passar per cap col·lecció innecessària. [Diagrama en gran](https://ibb.co/dDxnFVM)
 ![](https://i.ibb.co/1TjH1PQ/Join-Party-Firebase-1.png)
-<img src="https://i.ibb.co/1TjH1PQ/Join-Party-Firebase-1.png" width="200%">
-
 
 ## Wireframes 📱✏️
 [Wireframes al Figma](https://www.figma.com/file/kEBs16Id5T4Z3Tk8wYhrjG/JoinParty?node-id=0%3A1)
