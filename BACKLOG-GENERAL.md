@@ -18,7 +18,7 @@ Aplicació de tipus "video conferencia" on pots veure esdeveniments amb els teus
 <li>Automatitzar integració dels vídeos a la plataforma ex: get videos API youtube, twitch</li>
 <li>Arribar acord amb discoteques per possar live sessions</li>
 ## Diagrama BBDD
-![](https://github.com/adriangc24/JoinParty/blob/master/assets/images/JoinParty.png)
+![](https://i.ibb.co/BGR1Jkc/Join-Party.png)
 
 ## Diagrama Despliegue📈 
 ![](https://i.ibb.co/Ykcy72x/Diagrama.png)
