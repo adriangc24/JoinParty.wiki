@@ -17,6 +17,7 @@ Aplicació de tipus "video conferencia" on pots veure esdeveniments amb els teus
 <li>Encriptació dades amb Firebase</li>
 <li>Automatitzar integració dels vídeos a la plataforma ex: get videos API youtube, twitch</li>
 <li>Arribar acord amb discoteques per possar live sessions</li>
+
 ## Diagrama BBDD
 ![](https://i.ibb.co/BGR1Jkc/Join-Party.png)
 
