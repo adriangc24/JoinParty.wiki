@@ -22,7 +22,7 @@ Aplicació de tipus "video conferencia" on pots veure esdeveniments amb els teus
 ![](https://i.ibb.co/BGR1Jkc/Join-Party.png)
 
 ## Diagrama Despliegue📈 
-![](https://i.ibb.co/Ykcy72x/Diagrama.png)
+![](https://i.ibb.co/PQnvyv7/Deployment.png)
 
 ## Diagrama arquitectura WebRTC
 ![](https://vietcanho.files.wordpress.com/2017/07/webrtc-peers.png?w=377&h=390)
@@ -30,7 +30,7 @@ Aplicació de tipus "video conferencia" on pots veure esdeveniments amb els teus
 ## Tecnologíes utilitzadas 🛠️
 * [REACT NATIVE](https://reactnative.dev/) - Framework per aplicacions natives basat en JS
 * [NATIVE BASE](https://nativebase.io/) - Llibreria de components react native
-* [FIREBASE](https://firebase.google.com/?hl=es) - Gestor de BBD no relacional i hosting (Backend Manager - BAAS Backend as a service)
+* [FIREBASE](https://firebase.google.com/?hl=es) - Gestor de BBD no relacional i hosting (BAAS Backend as a service)
 * [NODE JS](https://nodejs.org/es/) - Entorn d'execució JavaScript orientat a esdeveniments asíncrons del servidor
 * [WEBRTC](https://webrtc.org/) - Projecte Open source que permet establir connexions P2P amb possibilitat de fer streaming d'àudio i/o vídeo (videotrucada).
 
