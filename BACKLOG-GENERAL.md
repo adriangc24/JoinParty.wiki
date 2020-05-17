@@ -27,6 +27,7 @@ Aplicació de tipus "video conferencia" on pots veure esdeveniments amb els teus
 ![](https://i.ibb.co/PQnvyv7/Deployment.png)
 
 ## Diagrama arquitectura WebRTC
+- WebRTC, también conocido como Web Real-Time Communications, es un proyecto de código abierto – promovido por Google, Mozilla y otros – que permite comunicaciones en tiempo real sin plug-ins a través de una API Javascript. Facilita las aplicaciones de llamadas de voz, chat de video y compartimiento de archivos entre navegadores.
 ![](https://vietcanho.files.wordpress.com/2017/07/webrtc-peers.png?w=377&h=390)
 
 ## Tecnologíes utilitzadas 🛠️
