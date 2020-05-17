@@ -46,7 +46,12 @@ WebRTC, también conocido como Web Real-Time Communications, es un proyecto de c
 
 ## Wireframes 📱✏️
 https://www.figma.com/file/kEBs16Id5T4Z3Tk8wYhrjG/JoinParty?node-id=0%3A1
+![](https://i.ibb.co/bLqnS2Z/login.png)
+![](https://i.ibb.co/Df2mb05/register.png)
+![](https://i.ibb.co/KLZJfFR/home.png)
+![](https://i.ibb.co/NjYP5j2/profile-Screen.png)
+![](https://i.ibb.co/NZTvVcQ/search1.png)
+![](https://i.ibb.co/PNQJy1p/search2.png)
+![](https://i.ibb.co/pWmHq94/call.png)
 
-![](https://i.ibb.co/YDZZHCD/Anotaci-n-2020-05-12-175032.png)
-![](https://i.ibb.co/Xp297xS/Anotaci-n-2020-05-12-175101.png)
-![](https://i.ibb.co/1nHJT0Y/Anotaci-n-2020-05-12-175118.png)
+
