@@ -33,7 +33,7 @@ Hem decidit escollir aquestes tecnologíes ja que són pioneres al mercat actual
 
 ## Diagrama Despliegue📈 
 - Hem utilitzat Firebase com a backend manager ja que porta integrat NODE JS versió 8, per això que facilita molt la integració amb l'applicació i el deployment.
-- Utilitzem Node peró només quan volem pujar algun trigger a la BBD (Firebase functions)<br/>
+- Utilitzem Node peró només quan volem pujar algun trigger a la BBD (Firebase functions)<br>
 ![](https://i.ibb.co/1TjH1PQ/Join-Party-Firebase-1.png)
 
 ## Diagrama arquitectura WebRTC
